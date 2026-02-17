@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./stylesss/style.css">
+    <title>lista de exercicios</title>
+</head>
+<body>
+    <main>  
+        <img class="image" src="./img/weight.svg" alt="weight icon">
+        <form>
+            <input 
+                type="text" 
+                placeholder="Type an physical exercise" 
+                id="input-search"
+                class="campo-busca"
+            >
+            <button class="botao-add" id="input-btn" type="button"><img src="./img/add.svg" alt="add icon"></button>
+        </form>
+        <div class="conteiner-lista">
+            <h2><strong>List of exercises:</strong></h2>
+            <hr>
+            <ul id="lista-de-compras"></ul>
+            <p class="msg-lista-vazia">Your list is empty. <br>Add the exercises so, <br> don't forget them!</p>
+        </div>  
+    </main>
+    <script type="module" src="index.js"></script>  
+</body>
+</html>

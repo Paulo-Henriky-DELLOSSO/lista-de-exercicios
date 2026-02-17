@@ -1,0 +1,104 @@
+@import url(/stylesss/reset.css);
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    /* cores */
+    --cor-fundo-body: #adc178;
+    --cor-fundo-main: #e7bc91;
+    --cor-borders: black;
+
+    /* fonts */
+    --fonte-primaria: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: var(--cor-fundo-body);
+    font-family: var(--fonte-primaria);
+    font-size: 16px;
+    box-sizing: border-box;
+    height: 100vh;
+    padding: 2vw 30vw 0 30vw;
+}
+
+main {
+    background-color: var(--cor-fundo-main);
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 50px 120px 300px 120px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+
+.image {
+    width: 10vw;
+    height: auto;
+}
+
+form {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.campo-busca {
+    width: 350px;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+.campo-busca::placeholder {
+    font-size: 16px;
+}
+
+.botao-add {   
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+h2 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+hr {
+    width: auto;  
+    border: 1px solid black;
+}
+
+ul {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.item-list {
+    margin: 5px 0;
+}
+
+.item-nome {
+    font-size: 18px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.item-data {
+    font-size: 15px;
+    font-weight: 300;
+}
+
+.checkbox-conteiner {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.msg-lista-vazia {
+    margin-top: 0.3em;
+    font-size: 35px;   
+}
